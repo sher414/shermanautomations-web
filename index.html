@@ -22,7 +22,7 @@
 <meta name="twitter:description" content="Ingeniero Industrial (UTN) con 15+ años en mejora de procesos, ahora especializado en automatización con n8n, IA aplicada y transformación digital.">
 <meta name="twitter:image" content="https://shermanautomations.com/assets/flyer-banner.png">
 
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230F2438'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' fill='%23E8A548' text-anchor='middle'%3ESA%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 
 <script type="application/ld+json">
 {
@@ -81,9 +81,9 @@
   .wrap{max-width:1140px; margin:0 auto; padding:0 28px;}
 
   #progressBar{position:fixed; top:0; left:0; height:3px; background:var(--amber); z-index:100; width:0%; transition:width 0.1s linear;}
-  nav.topnav{position:sticky; top:0; z-index:50; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; padding:18px 28px; background:rgba(10,27,43,0.82); backdrop-filter:blur(8px); border-bottom:1px solid rgba(127,179,211,0.35); font-family:var(--mono); font-size:13px; letter-spacing:0.05em;}
-  nav.topnav .brand{color:var(--paper); font-weight:600;}
-  nav.topnav .brand span{color:var(--amber);}
+  nav.topnav{position:sticky; top:0; z-index:50; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; padding:12px 28px; background:rgba(10,27,43,0.82); backdrop-filter:blur(8px); border-bottom:1px solid rgba(127,179,211,0.35); font-family:var(--mono); font-size:13px; letter-spacing:0.05em;}
+  nav.topnav .brand{display:block; line-height:0;}
+  nav.topnav .brand img{display:block; height:44px; width:auto;}
   nav.topnav .links{display:flex; gap:26px; flex-wrap:wrap;}
   nav.topnav a{text-decoration:none; color:var(--steel); transition:color 0.15s ease;}
   nav.topnav a.active{color:var(--amber);}
@@ -199,7 +199,7 @@
 <div id="progressBar"></div>
 
 <nav class="topnav">
-  <div class="brand">SHERMAN<span>·</span>AUTOMATIONS</div>
+  <a class="brand" href="/" aria-label="Sherman Automations, inicio"><img src="/assets/logo-fondo-oscuro.svg" alt="Sherman Automations" width="145" height="44"></a>
   <div class="links">
     <a href="#servicios" data-section="servicios">Servicios</a>
     <a href="#casos" data-section="casos">Casos</a>
